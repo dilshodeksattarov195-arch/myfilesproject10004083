@@ -1,0 +1,7 @@
+body { background: #3317aa; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 44px; display: flex; }
+.block-filter-0 { color: #d18776; font-size: 20px; margin-bottom: 5px; }
+.block-session-1 { color: #c65815; font-size: 18px; margin-bottom: 5px; }
+.block-database-2 { color: #93dc90; font-size: 12px; margin-bottom: 5px; }
+.block-sms-3 { color: #376def; font-size: 16px; margin-bottom: 5px; }
+.block-notify-4 { color: #e0831b; font-size: 17px; margin-bottom: 5px; }
